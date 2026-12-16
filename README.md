@@ -102,6 +102,14 @@ Expects standard `{ success: boolean, data: ..., message?: string }` responses a
 - `npm run typecheck` — Run TypeScript compiler check
 - `npm run test` — Run Vitest unit/component tests
 
+## For Developers (Publishing to npm)
+
+```bash
+npm login
+npm version patch
+npm publish
+```
+
 ## License
 
 MIT © 2026 Afzal Alam
