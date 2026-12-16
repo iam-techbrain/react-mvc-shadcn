@@ -2,12 +2,17 @@
 
 Production-ready **React + TypeScript + Vite + Tailwind CSS + shadcn/ui** boilerplate pre-wired to work seamlessly with [`express-mvc-prisma`](https://www.npmjs.com/package/create-express-mvc-prisma) (`iam-techbrain/express-mvc-prisma`).
 
-## Quick Start
+## Quick Start (npm CLI)
 
-Scaffold a new frontend project using `npx`:
+Scaffold a new frontend project using [`create-react-mvc-shadcn`](https://www.npmjs.com/package/create-react-mvc-shadcn) via `npx` or global `npm`:
 
 ```bash
+# Recommended (no global install needed)
 npx create-react-mvc-shadcn my-app
+# or install globally:
+npm install -g create-react-mvc-shadcn
+create-react-mvc-shadcn my-app
+
 cd my-app
 npm install
 npm run dev
@@ -22,6 +27,42 @@ The CLI automatically copies the template, creates `.env` from `.env.example`, a
 - **Routing & HTTP**: `react-router-dom` + `axios` (Bearer token interceptor + 401 session handling)
 - **Validation**: `zod`
 - **Testing**: Vitest + React Testing Library
+
+## Project Structure
+
+```text
+react-mvc-shadcn/
+├── src/
+│   ├── main.tsx                # React entrypoint
+│   ├── App.tsx                 # App router & providers
+│   ├── index.css               # Tailwind CSS v4 styles
+│   ├── components/
+│   │   ├── guards/             # Route & role guards (ProtectedRoute, RoleGuard)
+│   │   ├── layout/             # AppLayout shell (sidebar, header)
+│   │   └── ui/                 # shadcn/ui components (Button, Card, Table, Dialog, etc.)
+│   ├── context/
+│   │   └── AuthContext.tsx     # Auth state, login/logout & Demo Mode context
+│   ├── lib/
+│   │   ├── api.ts              # Axios client (Bearer token interceptor + 401 handler)
+│   │   ├── demo.ts             # Offline demo data for testing UI without backend
+│   │   └── utils.ts            # Utility helpers (cn)
+│   ├── pages/                  # Route pages (Landing, Login, Register, Dashboard, Users, Levels, Profile)
+│   ├── services/               # API service modules (auth, levels, users)
+│   ├── types/
+│   │   └── index.ts            # Shared TypeScript interfaces
+│   └── test/                   # Vitest + React Testing Library tests
+├── bin/
+│   └── cli.js                  # npm CLI scaffolder (create-react-mvc-shadcn)
+├── public/                     # Static assets
+├── .env.example
+├── .gitignore
+├── components.json             # shadcn/ui configuration
+├── package.json                # Dependencies, npm metadata & CLI bin
+├── vite.config.ts
+├── vitest.config.ts
+├── LICENSE                     # MIT © 2026 Afzal Alam
+└── README.md
+```
 
 ## Environment Variables
 
