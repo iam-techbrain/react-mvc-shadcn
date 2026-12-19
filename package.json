@@ -7,7 +7,7 @@
   "author": "Afzal Alam",
   "type": "module",
   "bin": {
-    "create-react-mvc-shadcn": "./bin/cli.js"
+    "create-react-mvc-shadcn": "bin/cli.js"
   },
   "files": [
     "bin",
