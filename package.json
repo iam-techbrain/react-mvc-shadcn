@@ -1,6 +1,6 @@
 {
   "name": "create-react-mvc-shadcn",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "private": false,
   "description": "Production-ready React + TypeScript + Vite + Tailwind CSS + shadcn/ui boilerplate connected to create-express-mvc-prisma",
   "license": "MIT",
