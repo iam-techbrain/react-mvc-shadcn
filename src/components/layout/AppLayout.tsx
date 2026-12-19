@@ -7,6 +7,7 @@ import {
   Layers,
   LogOut,
   Moon,
+  Package,
   Search,
   Settings,
   ShieldCheck,
@@ -57,6 +58,7 @@ interface NavItem {
 
 const NAV_ITEMS: NavItem[] = [
   { label: 'Dashboard', to: '/dashboard', icon: LayoutDashboard, group: 'General' },
+  { label: 'Products', to: '/products', icon: Package, group: 'General' },
   { label: 'Users', to: '/users', icon: Users, group: 'General', roles: ['ADMIN', 'MANAGER'] },
   { label: 'Levels', to: '/levels', icon: Layers, group: 'General', roles: ['ADMIN'] },
   { label: 'Settings', to: '/profile', icon: Settings, group: 'Other' },

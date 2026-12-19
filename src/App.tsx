@@ -8,6 +8,7 @@ import { DashboardPage } from '@/pages/DashboardPage';
 import { LandingPage } from '@/pages/LandingPage';
 import { LevelsPage } from '@/pages/LevelsPage';
 import { LoginPage } from '@/pages/LoginPage';
+import { ProductsPage } from '@/pages/ProductsPage';
 import { ProfilePage } from '@/pages/ProfilePage';
 import { RegisterPage } from '@/pages/RegisterPage';
 import { UsersPage } from '@/pages/UsersPage';
@@ -23,6 +24,7 @@ export function App() {
           <Route element={<ProtectedRoute />}>
             <Route element={<AppLayout />}>
               <Route path="/dashboard" element={<DashboardPage />} />
+              <Route path="/products" element={<ProductsPage />} />
               <Route
                 path="/users"
                 element={
