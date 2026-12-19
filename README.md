@@ -7,18 +7,18 @@ Production-ready **React + TypeScript + Vite + Tailwind CSS + shadcn/ui** boiler
 Scaffold a new frontend project using [`create-react-mvc-shadcn`](https://www.npmjs.com/package/create-react-mvc-shadcn) via `npx` or global `npm`:
 
 ```bash
-# Recommended (no global install needed)
+# Recommended (prompts for project directory & installs dependencies automatically)
+npx create-react-mvc-shadcn
+# or pass a folder name directly:
 npx create-react-mvc-shadcn my-app
-# or install globally:
-npm install -g create-react-mvc-shadcn
-create-react-mvc-shadcn my-app
+# or using npm create:
+npm create react-mvc-shadcn my-app
 
 cd my-app
-npm install
 npm run dev
 ```
 
-The CLI automatically copies the template, creates `.env` from `.env.example`, and updates `package.json` with your project name.
+The CLI automatically copies the template, creates `.env` from `.env.example`, updates `package.json` with your project name, and runs `npm install`.
 
 ## Tech Stack
 
